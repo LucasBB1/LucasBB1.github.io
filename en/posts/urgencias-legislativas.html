@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Everything is urgent — Lucas Bottinelli Baltra</title>
+  <meta name="description" content="Working Paper No. 9. Use and effect of executive legislative urgencies in Chile in a fragmented Congress, 2006–2026.">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <link rel="alternate" hreflang="es" href="https://lucasbb1.github.io/posts/urgencias-legislativas.html">
+  <link rel="alternate" hreflang="en" href="https://lucasbb1.github.io/en/posts/urgencias-legislativas.html">
+  <link rel="alternate" hreflang="x-default" href="https://lucasbb1.github.io/posts/urgencias-legislativas.html">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%231f4e5f%22/%3E%3Ctext x=%2216%22 y=%2221%22 font-family=%22Georgia,serif%22 font-size=%2214%22 font-weight=%22700%22 fill=%22%23ffffff%22 text-anchor=%22middle%22%3ELB%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="site">
+    <nav>
+      <a class="brand" href="../index.html">Lucas Bottinelli Baltra</a>
+      <span class="nav-tools"><a class="lang-toggle" href="../../posts/urgencias-legislativas.html" hreflang="es" lang="es" data-lang="es" title="Leer en español" aria-label="Leer en español">ES</a><button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">◐</button></span>
+      <div class="nav-links">
+        <a class="navlink" href="../index.html">Home</a>
+        <a class="navlink" href="../experiencia.html">Experience</a>
+        <a class="navlink" href="../investigacion.html">Research</a>
+        <a class="navlink" href="../consultoria.html">Consulting</a>
+        <a class="navlink active" href="../blog.html">Blog</a>
+        <a class="navlink" href="../cv.html">CV</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <article class="post">
+      <h1>Everything is urgent: the inflation of executive legislative urgencies in Chile in a fragmented Congress, 2006–2026</h1>
+      <p class="post-meta">Lucas Bottinelli Baltra (<a href="https://orcid.org/0009-0000-4865-7261">ORCID 0009-0000-4865-7261</a>) · MA candidate in Political Science, Pontificia Universidad Católica de Chile<br>Working Paper No. 9 · December 2026 · Not peer reviewed · Full paper in Spanish</p>
+      <div class="doc-links">
+        <a href="../../documentos/Bottinelli-Baltra_2026_Urgencias-Legislativas.pdf">Full paper (PDF, Spanish)</a>
+        <a href="https://github.com/LucasBB1/Urgencias-Legislativas">Data and code</a>
+        <a href="https://doi.org/10.5281/zenodo.24730763">DOI: 10.5281/zenodo.24730763</a>
+      </div>
+      <p>Chile's Constitution allows the President to declare a bill urgent, which requires each chamber to act within 30, 15 or 6 days depending on the type of urgency. It is one of the tools that made Chile's executive one of the most powerful in Latin America, and its use was transformed when Congress fragmented after the end of the binomial electoral system.</p>
+      <p>This working paper examines how the use of urgencies changed between 2006 and 2026 and whether they kept their effect on the legislative process. This entry summarises the findings; the full paper develops the theoretical framework, the method and the limitations.</p>
+      <h2>Data and methods</h2>
+      <p>The analysis compiles the full history of the 1,830 bills submitted by the governments of Michelle Bachelet, Sebastián Piñera, Gabriel Boric and José Antonio Kast, with 20,111 urgency motions, from the Senate's web service and the Chamber's open data. Cox duration models, in which the urgency in force varies over the course of each bill, estimate its relationship with passage, and count models measure the intensity of use. All processing is reproducible in R.</p>
+      <h2>Four findings</h2>
+      <h3>1. Urgency use doubled</h3>
+      <p>The Piñera II and Boric governments issued between 112 and 119 urgency motions per month, compared with 42 to 72 under earlier governments. Immediate discussion, the most demanding urgency, rose from about 10% to about 20% of the total.</p>
+      <figure>
+        <img src="../../img/urgencias-legislativas/g1-urgencias_por_mes.png" alt="Stacked bar chart of urgency motions issued per month by each government, by type" loading="lazy">
+        <figcaption>Urgency motions issued per month in office, by type. Own elaboration with Senate and Chamber data.</figcaption>
+      </figure>
+      <h3>2. Urgencies that are renewed</h3>
+      <p>More than half of all urgencies renew an earlier one on the same bill, and under Piñera II that share reached 77%. Urgency works less as a deadline than as a record of the agenda the executive communicates to Congress.</p>
+      <h3>3. Inflation without devaluation</h3>
+      <p>The effect of each type of urgency on the likelihood of passage is virtually identical before and after 2018. What changed was the fate of bills without urgency, whose daily likelihood of passage fell to a quarter. In a fragmented Congress, almost nothing moves without urgency.</p>
+      <figure>
+        <img src="../../img/urgencias-legislativas/g3-hr_urgencia_gobierno.png" alt="Dot chart of the hazard ratio of passage with an urgency in force under each government, log scale" loading="lazy">
+        <figcaption>Hazard ratio of passage with an urgency in force, by government in office. Its rise reflects the collapse of passage without urgency. Own elaboration with Senate data.</figcaption>
+      </figure>
+      <h3>4. Smaller government coalitions, more urgencies</h3>
+      <p>The two Bachelet governments, the only ones with a majority in the Chamber, used the fewest urgencies, and Piñera II and Boric, with less than half of the Chamber, the most. The correlation between the government coalition's seat share and urgencies per month is −0.78, although the relationship coincides with the change of electoral system and cannot be separated from it with only six governments.</p>
+      <figure>
+        <img src="../../img/urgencias-legislativas/g4-oficialismo_urgencias.png" alt="Scatter plot of the government coalition's Chamber seat share and urgency motions per month for each government" loading="lazy">
+        <figcaption>Government coalition seats in the Chamber at the start of each term and urgency motions per month in office. Own elaboration with Senate data and official election results.</figcaption>
+      </figure>
+      <h2>Scope</h2>
+      <p>The executive tends to declare immediate discussion when a bill is ready for a vote, so hazard ratios should be read as associations rather than causal effects. The data cover only bills submitted since 2006 and exclude urgencies on members' bills. Results for the Kast government rest on less than nine months and should be read as preliminary.</p>
+      <h2>How to cite</h2>
+      <p class="cite">Bottinelli Baltra, L. (2026). <em>Todo es urgente: la inflación de las urgencias legislativas del Ejecutivo chileno frente a un Congreso fragmentado, 2006–2026</em> (Documento de trabajo N.° 9). <a href="https://doi.org/10.5281/zenodo.24730763">https://doi.org/10.5281/zenodo.24730763</a></p>
+      <p>The R code and processed data are archived in Zenodo at <a href="https://doi.org/10.5281/zenodo.24730715">https://doi.org/10.5281/zenodo.24730715</a>.</p>
+      <a class="back" href="../blog.html">← Back to the blog</a>
+    </article>
+  </main>
+
+  <footer class="site">
+    Lucas Bottinelli Baltra · Santiago, Chile
+  </footer>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var saved = null; try { saved = localStorage.getItem('theme'); } catch (e) {}
+      if (saved) root.setAttribute('data-theme', saved);
+      function current() {
+        if (root.getAttribute('data-theme')) return root.getAttribute('data-theme');
+        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.addEventListener('DOMContentLoaded', function () {
+        var btn = document.getElementById('themeToggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+          var next = current() === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+        });
+      });
+    })();
+  </script>
+  <script>
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a.lang-toggle');
+      if (a) { try { localStorage.setItem('lang', a.getAttribute('data-lang')); } catch (err) {} }
+    });
+  </script>
+</body>
+</html>

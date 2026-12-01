@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo es urgente — Lucas Bottinelli Baltra</title>
+  <meta name="description" content="Documento de trabajo N.° 9. Uso y efecto de las urgencias legislativas del Ejecutivo chileno frente a un Congreso fragmentado, 2006–2026.">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+  <link rel="alternate" hreflang="es" href="https://lucasbb1.github.io/posts/urgencias-legislativas.html">
+  <link rel="alternate" hreflang="en" href="https://lucasbb1.github.io/en/posts/urgencias-legislativas.html">
+  <link rel="alternate" hreflang="x-default" href="https://lucasbb1.github.io/posts/urgencias-legislativas.html">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%231f4e5f%22/%3E%3Ctext x=%2216%22 y=%2221%22 font-family=%22Georgia,serif%22 font-size=%2214%22 font-weight=%22700%22 fill=%22%23ffffff%22 text-anchor=%22middle%22%3ELB%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="site">
+    <nav>
+      <a class="brand" href="../index.html">Lucas Bottinelli Baltra</a>
+      <span class="nav-tools"><a class="lang-toggle" href="../en/posts/urgencias-legislativas.html" hreflang="en" lang="en" data-lang="en" title="Read in English" aria-label="Read in English">EN</a><button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">◐</button></span>
+      <div class="nav-links">
+        <a class="navlink" href="../index.html">Inicio</a>
+        <a class="navlink" href="../experiencia.html">Experiencia</a>
+        <a class="navlink" href="../investigacion.html">Investigación</a>
+        <a class="navlink" href="../consultoria.html">Consultoría</a>
+        <a class="navlink active" href="../blog.html">Blog</a>
+        <a class="navlink" href="../cv.html">CV</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <article class="post">
+      <h1>Todo es urgente: la inflación de las urgencias legislativas del Ejecutivo chileno frente a un Congreso fragmentado, 2006–2026</h1>
+      <p class="post-meta">Lucas Bottinelli Baltra (<a href="https://orcid.org/0009-0000-4865-7261">ORCID 0009-0000-4865-7261</a>) · Candidato a Magíster en Ciencia Política, Pontificia Universidad Católica de Chile<br>Documento de trabajo N.° 9 · Diciembre de 2026 · No evaluado por pares</p>
+      <div class="doc-links">
+        <a href="../documentos/Bottinelli-Baltra_2026_Urgencias-Legislativas.pdf">Documento completo (PDF)</a>
+        <a href="https://github.com/LucasBB1/Urgencias-Legislativas">Datos y código</a>
+        <a href="https://doi.org/10.5281/zenodo.24730763">DOI: 10.5281/zenodo.24730763</a>
+      </div>
+      <p>La Constitución permite al Presidente de la República hacer presente la urgencia de un proyecto de ley, lo que obliga a cada cámara a pronunciarse en 30, 15 o 6 días según el tipo de urgencia. Es una de las herramientas que hicieron del Ejecutivo chileno uno de los más poderosos de América Latina, y su uso se transformó cuando el Congreso se fragmentó tras el fin del sistema binominal.</p>
+      <p>Este documento de trabajo estudia cómo cambió el uso de las urgencias entre 2006 y 2026 y si mantuvieron su efecto sobre la tramitación. Esta entrada resume los hallazgos, y el documento completo desarrolla el marco teórico, el método y las limitaciones.</p>
+      <h2>Datos y métodos</h2>
+      <p>El análisis reúne el historial completo de los 1.830 mensajes presentados por los gobiernos de Michelle Bachelet, Sebastián Piñera, Gabriel Boric y José Antonio Kast, con 20.111 urgencias, a partir del servicio de datos del Senado y de los datos abiertos de la Cámara. Modelos de duración de Cox, en que la urgencia vigente cambia a lo largo de la tramitación, estiman su relación con el despacho, y modelos de conteo miden la intensidad de su uso. Todo el procesamiento es reproducible en R.</p>
+      <h2>Cuatro hallazgos</h2>
+      <h3>1. El uso de urgencias se duplicó</h3>
+      <p>Los gobiernos de Piñera II y Boric presentaron entre 112 y 119 urgencias por mes, frente a entre 42 y 72 en los gobiernos anteriores a 2018. La discusión inmediata, la urgencia más exigente, pasó de alrededor de 10% a cerca de 20% del total.</p>
+      <figure>
+        <img src="../img/urgencias-legislativas/g1-urgencias_por_mes.png" alt="Gráfico de barras apiladas con las urgencias presentadas por mes en cada gobierno, separadas en simple, suma y discusión inmediata" loading="lazy">
+        <figcaption>Urgencias presentadas por mes de gobierno, por tipo. Elaboración propia con datos del Senado y de la Cámara.</figcaption>
+      </figure>
+      <h3>2. Urgencias que se renuevan</h3>
+      <p>Más de la mitad de las urgencias renuevan una anterior sobre el mismo proyecto, y en el gobierno de Piñera II esa proporción llegó a 77%. La urgencia funciona menos como un plazo que como un registro de la agenda que el Ejecutivo comunica al Congreso.</p>
+      <h3>3. Inflación sin devaluación</h3>
+      <p>El efecto de cada tipo de urgencia sobre la probabilidad de despacho es prácticamente igual antes y después de 2018. Lo que cambió fue el destino de los proyectos sin urgencia, cuya probabilidad diaria de despacho cayó a una cuarta parte. En un Congreso fragmentado, sin urgencia casi nada avanza.</p>
+      <figure>
+        <img src="../img/urgencias-legislativas/g3-hr_urgencia_gobierno.png" alt="Gráfico de puntos con la razón de riesgos de despacho con una urgencia vigente en cada gobierno, en escala logarítmica" loading="lazy">
+        <figcaption>Razón de riesgos de despacho con una urgencia vigente, por gobierno en funciones. Su aumento refleja la caída del despacho sin urgencia. Elaboración propia con datos del Senado.</figcaption>
+      </figure>
+      <h3>4. Menos oficialismo, más urgencias</h3>
+      <p>Los dos gobiernos de Bachelet, los únicos con mayoría en la Cámara, usaron menos urgencias, y los de Piñera II y Boric, con menos de la mitad de la Cámara, las que más. La correlación entre el peso del oficialismo y las urgencias por mes es de −0,78, aunque esa relación coincide con el cambio de sistema electoral y no puede separarse de él con solo seis gobiernos.</p>
+      <figure>
+        <img src="../img/urgencias-legislativas/g4-oficialismo_urgencias.png" alt="Gráfico de dispersión con los escaños del oficialismo en la Cámara y las urgencias por mes de cada gobierno" loading="lazy">
+        <figcaption>Escaños del oficialismo en la Cámara al inicio de cada período y urgencias por mes de gobierno. Elaboración propia con datos del Senado y resultados electorales oficiales.</figcaption>
+      </figure>
+      <h2>Alcance</h2>
+      <p>El Ejecutivo suele hacer presente la discusión inmediata cuando un proyecto está listo para votarse, por lo que las razones de riesgos deben leerse como asociaciones y no como efectos causales. La base incluye solo mensajes presentados desde 2006 y no las urgencias sobre mociones. Los resultados del gobierno de Kast se basan en menos de nueve meses y deben leerse como preliminares.</p>
+      <h2>Cómo citar</h2>
+      <p class="cite">Bottinelli Baltra, L. (2026). <em>Todo es urgente: la inflación de las urgencias legislativas del Ejecutivo chileno frente a un Congreso fragmentado, 2006–2026</em> (Documento de trabajo N.° 9). <a href="https://doi.org/10.5281/zenodo.24730763">https://doi.org/10.5281/zenodo.24730763</a></p>
+      <p>El código en R y los datos procesados están archivados en Zenodo, en <a href="https://doi.org/10.5281/zenodo.24730715">https://doi.org/10.5281/zenodo.24730715</a>.</p>
+      <a class="back" href="../blog.html">← Volver al blog</a>
+    </article>
+  </main>
+
+  <footer class="site">
+    Lucas Bottinelli Baltra · Santiago, Chile
+  </footer>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var saved = null; try { saved = localStorage.getItem('theme'); } catch (e) {}
+      if (saved) root.setAttribute('data-theme', saved);
+      function current() {
+        if (root.getAttribute('data-theme')) return root.getAttribute('data-theme');
+        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.addEventListener('DOMContentLoaded', function () {
+        var btn = document.getElementById('themeToggle');
+        if (!btn) return;
+        btn.addEventListener('click', function () {
+          var next = current() === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem('theme', next); } catch (e) {}
+        });
+      });
+    })();
+  </script>
+  <script>
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a.lang-toggle');
+      if (a) { try { localStorage.setItem('lang', a.getAttribute('data-lang')); } catch (err) {} }
+    });
+  </script>
+</body>
+</html>
